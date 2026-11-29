@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-11-29
+
+- [Web3 KOL spotlight: Changpeng Zhao (CZ) — "security is always the most important thing"](./posts/2026-11-29/03-web3-kol-cz.md)
+
 ### 2026-11-28
 
 - [Web3 KOL spotlight: ZachXBT — the investigator crypto can't ignore](./posts/2026-11-28/03-web3-kol-zachxbt.md)
