@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-01
+
+- [Web3 KOL spotlight: Hayden Adams (@haydenzadams) — "We went from zero percent of exchange market share to forty percent in eight years"](./posts/2026-12-01/03-web3-kol-haydenzadams.md)
+
 ### 2026-11-30
 
 - [Web3 KOL spotlight: Brian Armstrong (@brian_armstrong) — "Bitcoin is as important as it's ever been"](./posts/2026-11-30/03-web3-kol-brianarmstrong.md)
