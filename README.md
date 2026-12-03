@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-03
+
+- [Web3 KOL spotlight: Michael Saylor (@saylor) — "Strategy added 180,000 BTC while miners produced about 150,000"](./posts/2026-12-03/03-web3-kol-michael_saylor.md)
+
 ### 2026-12-02
 
 - [Web3 KOL spotlight: Brian Armstrong (@brian_armstrong) — calling the bottom and taking the bill to Davos](./posts/2026-12-02/03-web3-kol-brian_armstrong.md)
