@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-04
+
+- [Web3 KOL spotlight: Arthur Hayes (@CryptoHayes) — "Tear up your charts, we going deep"](./posts/2026-12-04/03-web3-kol-cryptohayes.md)
+
 ### 2026-12-03
 
 - [Web3 KOL spotlight: Michael Saylor (@saylor) — "Strategy added 180,000 BTC while miners produced about 150,000"](./posts/2026-12-03/03-web3-kol-michael_saylor.md)
