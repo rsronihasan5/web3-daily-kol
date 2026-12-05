@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-05
+
+- [Web3 KOL spotlight: Mark Cuban (@mcuban) — "I still own millions of dollars worth of crypto. Just in case I'm wrong."](./posts/2026-12-05/03-web3-kol-mcuban.md)
+
 ### 2026-12-04
 
 - [Web3 KOL spotlight: Arthur Hayes (@CryptoHayes) — "Tear up your charts, we going deep"](./posts/2026-12-04/03-web3-kol-cryptohayes.md)
