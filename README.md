@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-06
+
+- [Web3 KOL spotlight: Paolo Ardoino (@paoloardoino) — "No freeze."](./posts/2026-12-06/03-web3-kol-paoloardoino.md)
+
 ### 2026-12-05
 
 - [Web3 KOL spotlight: Mark Cuban (@mcuban) — "I still own millions of dollars worth of crypto. Just in case I'm wrong."](./posts/2026-12-05/03-web3-kol-mcuban.md)
