@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-08
+
+- [Web3 KOL spotlight: Justin Sun (@justinsuntron) — the man who turned a panic into a deadline](./posts/2026-12-08/03-web3-kol-justinsuntron.md)
+
 ### 2026-12-07
 
 - [Web3 KOL spotlight: Adam Back (@adam3us) — the man who read the fine print](./posts/2026-12-07/03-web3-kol-adam3us.md)
