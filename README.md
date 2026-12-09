@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-09
+
+- [Web3 KOL spotlight: Jeremy Allaire (@jerallaire) — the man making the case that open networks win](./posts/2026-12-09/03-web3-kol-jerallaire.md)
+
 ### 2026-12-08
 
 - [Web3 KOL spotlight: Justin Sun (@justinsuntron) — the man who turned a panic into a deadline](./posts/2026-12-08/03-web3-kol-justinsuntron.md)
