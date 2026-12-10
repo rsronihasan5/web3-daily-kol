@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-10
+
+- [Web3 KOL Spotlight: Jesse Pollak — building Base for agentic finance](./posts/2026-12-10/03-web3-kol-jessepollak.md)
+
 ### 2026-12-09
 
 - [Web3 KOL spotlight: Jeremy Allaire (@jerallaire) — the man making the case that open networks win](./posts/2026-12-09/03-web3-kol-jerallaire.md)
