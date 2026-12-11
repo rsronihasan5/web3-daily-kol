@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-11
+
+- [Web3 KOL Spotlight: Sandeep Nailwal — turning Polygon into a payments chain](./posts/2026-12-11/03-web3-kol-sandeepnailwal.md)
+
 ### 2026-12-10
 
 - [Web3 KOL Spotlight: Jesse Pollak — building Base for agentic finance](./posts/2026-12-10/03-web3-kol-jessepollak.md)
