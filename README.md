@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-12
+
+- [Web3 KOL Spotlight: Stani Kulechov — Aave's biggest stress test](./posts/2026-12-12/03-web3-kol-stanikulechov.md)
+
 ### 2026-12-11
 
 - [Web3 KOL Spotlight: Sandeep Nailwal — turning Polygon into a payments chain](./posts/2026-12-11/03-web3-kol-sandeepnailwal.md)
