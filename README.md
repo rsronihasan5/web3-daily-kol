@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-13
+
+- [Web3 KOL spotlight: Charles Hoskinson (@IOHK_Charles) — Cardano's founder, put on the spot over treasury transparency](./posts/2026-12-13/03-web3-kol-iohk_charles.md)
+
 ### 2026-12-12
 
 - [Web3 KOL Spotlight: Stani Kulechov — Aave's biggest stress test](./posts/2026-12-12/03-web3-kol-stanikulechov.md)
