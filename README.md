@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-14
+
+- [Web3 KOL spotlight: Jeff Yan (@chameleon_jeff) — the quiet quant behind Hyperliquid](./posts/2026-12-14/03-web3-kol-chameleon_jeff.md)
+
 ### 2026-12-13
 
 - [Web3 KOL spotlight: Charles Hoskinson (@IOHK_Charles) — Cardano's founder, put on the spot over treasury transparency](./posts/2026-12-13/03-web3-kol-iohk_charles.md)
