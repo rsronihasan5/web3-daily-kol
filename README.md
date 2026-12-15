@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-15
+
+- [Web3 KOL spotlight: Joseph Lubin (@ethereumJoseph) — "self custody will become a dominant theme of 2027"](./posts/2026-12-15/03-web3-kol-ethereumjoseph.md)
+
 ### 2026-12-14
 
 - [Web3 KOL spotlight: Jeff Yan (@chameleon_jeff) — the quiet quant behind Hyperliquid](./posts/2026-12-14/03-web3-kol-chameleon_jeff.md)
