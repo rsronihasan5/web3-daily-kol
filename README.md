@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-17
+
+- [Web3 KOL spotlight: Balaji Srinivasan (@balajis) — "time to go post-quantum immediately"](./posts/2026-12-17/03-web3-kol-balajis.md)
+
 ### 2026-12-16
 
 - [Web3 KOL spotlight: Raoul Pal (@RaoulGMI) — the macro-liquidity lens in Extreme Fear](./posts/2026-12-16/03-web3-kol-raoulgmi.md)
