@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-18
+
+- [Web3 KOL spotlight: Mert Mumtaz (@mert) — privacy as crypto's "HTTP to HTTPS" moment](./posts/2026-12-18/03-web3-kol-mert.md)
+
 ### 2026-12-17
 
 - [Web3 KOL spotlight: Balaji Srinivasan (@balajis) — "time to go post-quantum immediately"](./posts/2026-12-17/03-web3-kol-balajis.md)
